@@ -5,3 +5,5 @@
 data/raw_fastq/*.fastq.gz
 results/cleaned_reads/*.fastq.gzscripts/data/raw_fastq/*.fastq.gz
 scripts/results/cleaned_reads/*.fastq.gz
+scripts/data/raw_fastq/*.fastq.gz
+scripts/results/cleaned_reads/*.fastq.gz
