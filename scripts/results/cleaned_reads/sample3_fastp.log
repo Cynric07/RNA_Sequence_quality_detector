@@ -1,0 +1,52 @@
+Detecting adapter sequence for read1...
+CGGCAAACAGACTTTGATCCGGAGATCTCTGAATGGGGGAACCCACCTAGGATAACCTAG
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 1320662
+total bases: 172742981
+Q20 bases: 171111941(99.0558%)
+Q30 bases: 170565667(98.7396%)
+Q40 bases: 951(0.000550529%)
+
+Read2 before filtering:
+total reads: 1320662
+total bases: 172562547
+Q20 bases: 170339143(98.7115%)
+Q30 bases: 169573157(98.2676%)
+Q40 bases: 1623(0.000940529%)
+
+Read1 after filtering:
+total reads: 1311350
+total bases: 170487501
+Q20 bases: 168875509(99.0545%)
+Q30 bases: 168336180(98.7381%)
+Q40 bases: 951(0.000557812%)
+
+Read2 after filtering:
+total reads: 1311350
+total bases: 170887023
+Q20 bases: 168691455(98.7152%)
+Q30 bases: 167935444(98.2728%)
+Q40 bases: 1618(0.000946824%)
+
+Filtering result:
+reads passed filter: 2622700
+reads failed due to low quality: 174
+reads failed due to too many N: 0
+reads failed due to too short: 18450
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 68332
+bases trimmed due to adapters: 2293144
+
+Duplication rate: 65.4538%
+
+Insert size peak (evaluated by paired-end reads): 88
+
+JSON report: results/cleaned_reads/sample3_fastp.json
+HTML report: results/cleaned_reads/sample3_fastp.html
+
+fastp -i data/raw_fastq/sample3_R1.fastq.gz -I data/raw_fastq/sample3_R2.fastq.gz -o results/cleaned_reads/sample3_clean_R1.fastq.gz -O results/cleaned_reads/sample3_clean_R2.fastq.gz --detect_adapter_for_pe --qualified_quality_phred 20 --unqualified_percent_limit 30 --length_required 50 --cut_front --cut_tail --cut_window_size 4 --cut_mean_quality 20 --html results/cleaned_reads/sample3_fastp.html --json results/cleaned_reads/sample3_fastp.json --thread 4 
+fastp v1.1.0, time used: 24 seconds

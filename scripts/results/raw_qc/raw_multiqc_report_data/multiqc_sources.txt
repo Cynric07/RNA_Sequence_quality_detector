@@ -1,0 +1,13 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	sample1_R1	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample1_R1_fastqc.zip
+FastQC	all_sections	sample1_R2	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample1_R2_fastqc.zip
+FastQC	all_sections	sample2_R1	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample2_R1_fastqc.zip
+FastQC	all_sections	sample2_R2	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample2_R2_fastqc.zip
+FastQC	all_sections	sample3_R1	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample3_R1_fastqc.zip
+FastQC	all_sections	sample3_R2	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample3_R2_fastqc.zip
+FastQC	all_sections	sample4_R1	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample4_R1_fastqc.zip
+FastQC	all_sections	sample4_R2	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample4_R2_fastqc.zip
+FastQC	all_sections	sample5_R1	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample5_R1_fastqc.zip
+FastQC	all_sections	sample5_R2	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample5_R2_fastqc.zip
+FastQC	all_sections	sample6_R1	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample6_R1_fastqc.zip
+FastQC	all_sections	sample6_R2	/Users/cynricjoshuamuller/Documents/cynricneu/Github Projects/RNA_Sequence_quality_detector/scripts/results/raw_qc/sample6_R2_fastqc.zip

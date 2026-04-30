@@ -1,0 +1,13 @@
+Sample	Unique Reads	Duplicate Reads
+sample1_clean_R1	89074.0	2104404.0
+sample1_clean_R2	112392.0	2081086.0
+sample2_clean_R1	56943.0	1673449.0
+sample2_clean_R2	77428.0	1652964.0
+sample3_clean_R1	58966.0	1252384.0
+sample3_clean_R2	79036.0	1232314.0
+sample4_clean_R1	51354.0	1824725.0
+sample4_clean_R2	83415.0	1792664.0
+sample5_clean_R1	109946.0	1937156.0
+sample5_clean_R2	150078.0	1897024.0
+sample6_clean_R1	68410.0	3148653.0
+sample6_clean_R2	111460.0	3105603.0

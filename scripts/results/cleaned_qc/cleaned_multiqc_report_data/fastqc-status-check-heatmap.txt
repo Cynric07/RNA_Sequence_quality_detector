@@ -1,0 +1,13 @@
+.	Basic Statistics	Per Base Sequence Quality	Per Sequence Quality Scores	Per Base Sequence Content	Per Sequence GC Content	Per Base N Content	Sequence Length Distribution	Sequence Duplication Levels	Overrepresented Sequences	Adapter Content
+sample1_clean_R1	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample1_clean_R2	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample2_clean_R1	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample2_clean_R2	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample3_clean_R1	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample3_clean_R2	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample4_clean_R1	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample4_clean_R2	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample5_clean_R1	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample5_clean_R2	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample6_clean_R1	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1
+sample6_clean_R2	1	1	1	0.25	0.25	1	0.5	0.25	0.25	1

@@ -1,0 +1,6 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+data/raw_fastq/*.fastq.gz
+results/cleaned_reads/*.fastq.gz
