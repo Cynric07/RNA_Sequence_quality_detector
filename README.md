@@ -15,7 +15,7 @@ During the analysis of RNA-seq data from *Pseudomonas aeruginosa* stress respons
 ```         
 project/
 ├── data/
-│   └── dataset_info.md.                         ← Information about the dataset
+│   └── dataset_info.md                         ← Information about the dataset
 └── presentation/
 ├── README.md
 ├── reports/
